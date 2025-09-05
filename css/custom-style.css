@@ -1,0 +1,513 @@
+/* Custom Color Styles for Tailor Management System */
+
+/* New color scheme variables */
+:root {
+  --primary: #6a5acd;        /* Slate blue */
+  --primary-dark: #5649b8;
+  --primary-light: #8a7bdb;
+  --secondary: #ff6b6b;      /* Coral red */
+  --success: #4caf50;        /* Green */
+  --info: #26c6da;           /* Cyan */
+  --warning: #ffa726;        /* Orange */
+  --danger: #ef5350;         /* Light red */
+  --dark: #343a40;           /* Dark gray */
+  --light: #f8f9fa;          /* Light gray */
+  --sidebar-bg: #2c3e50;     /* Dark slate */
+  --header-bg: #ffffff;      /* White */
+  --body-bg: #f5f7fa;        /* Light blue-gray */
+  --text-color: #6c757d;
+  --heading-color: #495057;
+}
+
+/* Update body background */
+body {
+  background: var(--body-bg) !important;
+  color: var(--text-color);
+}
+
+/* Update header bar */
+.headerbar {
+  background: var(--header-bg);
+  border-bottom: 1px solid #e1e8ed;
+}
+
+/* Update left panel */
+.leftpanel {
+  background: var(--sidebar-bg);
+}
+
+.logopanel {
+  background: var(--sidebar-bg) !important;
+}
+
+.logopanel h1 {
+  color: #fff !important;
+}
+
+.logopanel h1 span {
+  color: var(--secondary) !important;
+}
+
+/* Update sidebar navigation */
+.nav-bracket > li > a {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.nav-bracket > li > a:hover,
+.nav-bracket > li > a:active,
+.nav-bracket > li > a:focus {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #fff;
+}
+
+.nav-bracket > li.active > a,
+.nav-bracket > li.active > a:hover,
+.nav-bracket > li.active > a:focus {
+  background-color: var(--primary);
+  color: #fff;
+}
+
+.nav-bracket > li.nav-active > a {
+  background-color: var(--primary);
+  color: #fff;
+}
+
+.nav-bracket .children > li > a:hover,
+.nav-bracket .children > li > a:active,
+.nav-bracket .children > li > a:focus {
+  color: var(--primary) !important;
+}
+
+.nav-bracket .children > li.active > a {
+  color: var(--primary) !important;
+}
+
+.nav-bracket > li.nav-parent > a:hover,
+.nav-bracket > li.nav-parent > a:active {
+  color: #fff;
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Update panel styling */
+.pageheader {
+  background: var(--header-bg);
+  border-bottom: 1px solid #e1e8ed;
+}
+
+.pageheader h2 {
+  color: var(--heading-color);
+}
+
+.panel-stat .stat {
+  color: #fff;
+}
+
+.panel-stat .panel-heading {
+  background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+}
+
+.panel-stat .stat-label {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* Update dashboard panels */
+.panel-primary .panel-heading {
+  background-color: var(--primary) !important;
+}
+
+.panel-success .panel-heading {
+  background-color: var(--success) !important;
+}
+
+.panel-warning .panel-heading {
+  background-color: var(--warning) !important;
+}
+
+.panel-danger .panel-heading {
+  background-color: var(--danger) !important;
+}
+
+.panel-info .panel-heading {
+  background-color: var(--info) !important;
+}
+
+.panel-dark .panel-heading {
+  background-color: var(--dark) !important;
+}
+
+/* Update buttons */
+.btn-primary {
+  background-color: var(--primary);
+  border-color: var(--primary);
+}
+
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:active {
+  background-color: var(--primary-dark);
+  border-color: var(--primary-dark);
+}
+
+.btn-success {
+  background-color: var(--success);
+  border-color: var(--success);
+}
+
+.btn-success:hover,
+.btn-success:focus,
+.btn-success:active {
+  background-color: #43a047;
+  border-color: #43a047;
+}
+
+.btn-info {
+  background-color: var(--info);
+  border-color: var(--info);
+}
+
+.btn-info:hover,
+.btn-info:focus,
+.btn-info:active {
+  background-color: #00acc1;
+  border-color: #00acc1;
+}
+
+.btn-warning {
+  background-color: var(--warning);
+  border-color: var(--warning);
+}
+
+.btn-warning:hover,
+.btn-warning:focus,
+.btn-warning:active {
+  background-color: #fb8c00;
+  border-color: #fb8c00;
+}
+
+.btn-danger {
+  background-color: var(--danger);
+  border-color: var(--danger);
+}
+
+.btn-danger:hover,
+.btn-danger:focus,
+.btn-danger:active {
+  background-color: #e53935;
+  border-color: #e53935;
+}
+
+.btn-secondary {
+  background-color: var(--secondary);
+  border-color: var(--secondary);
+}
+
+.btn-secondary:hover,
+.btn-secondary:focus,
+.btn-secondary:active {
+  background-color: #ff5252;
+  border-color: #ff5252;
+}
+
+/* Update form elements */
+.form-control {
+  border: 1px solid #ced4da;
+}
+
+.form-control:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 0.2rem rgba(106, 90, 205, 0.25);
+}
+
+/* Update tables */
+.table-primary thead tr th {
+  background-color: var(--primary) !important;
+  color: white;
+}
+
+.table-success thead tr th {
+  background-color: var(--success) !important;
+  color: white;
+}
+
+.table-warning thead tr th {
+  background-color: var(--warning) !important;
+  color: white;
+}
+
+.table-danger thead tr th {
+  background-color: var(--danger) !important;
+  color: white;
+}
+
+.table-info thead tr th {
+  background-color: var(--info) !important;
+  color: white;
+}
+
+.table-dark thead tr th {
+  background-color: var(--dark) !important;
+  color: white;
+}
+
+.table thead th {
+  border-bottom: 2px solid #dee2e6;
+}
+
+/* Update navigation */
+.headermenu .dropdown-menu-usermenu {
+  background: var(--dark);
+}
+
+.headermenu .dropdown-menu li a:hover {
+  background: var(--primary);
+}
+
+.menutoggle {
+  color: var(--primary);
+}
+
+.menutoggle:hover {
+  color: var(--primary-dark);
+  background-color: #f7f7f7;
+}
+
+/* Update top menu for horizontal layout */
+.headerbar .topnav > ul > li > a:hover,
+.headerbar .topnav > ul > li > a:focus,
+.headerbar .topnav > ul > li.open > a,
+.headerbar .topnav > ul > li.active > a {
+  box-shadow: 0 3px 0 var(--primary);
+  color: var(--primary);
+}
+
+.headerbar .topnav > ul > li .dropdown-menu > li > a:hover {
+  background: var(--primary);
+  color: #fff;
+}
+
+/* Update charts and other UI elements */
+.bg-primary {
+  background-color: var(--primary) !important;
+}
+
+.bg-success {
+  background-color: var(--success) !important;
+}
+
+.bg-warning {
+  background-color: var(--warning) !important;
+}
+
+.bg-danger {
+  background-color: var(--danger) !important;
+}
+
+.bg-info {
+  background-color: var(--info) !important;
+}
+
+.bg-secondary {
+  background-color: var(--secondary) !important;
+}
+
+.bg-dark {
+  background-color: var(--dark) !important;
+}
+
+.text-primary {
+  color: var(--primary) !important;
+}
+
+.text-success {
+  color: var(--success) !important;
+}
+
+.text-warning {
+  color: var(--warning) !important;
+}
+
+.text-danger {
+  color: var(--danger) !important;
+}
+
+.text-info {
+  color: var(--info) !important;
+}
+
+.text-secondary {
+  color: var(--secondary) !important;
+}
+
+.text-dark {
+  color: var(--dark) !important;
+}
+
+/* Update alerts */
+.alert-primary {
+  color: #fff;
+  background-color: var(--primary);
+  border-color: var(--primary);
+}
+
+.alert-success {
+  color: #fff;
+  background-color: var(--success);
+  border-color: var(--success);
+}
+
+.alert-warning {
+  color: #fff;
+  background-color: var(--warning);
+  border-color: var(--warning);
+}
+
+.alert-danger {
+  color: #fff;
+  background-color: var(--danger);
+  border-color: var(--danger);
+}
+
+.alert-info {
+  color: #fff;
+  background-color: var(--info);
+  border-color: var(--info);
+}
+
+/* Update badges */
+.badge-primary {
+  background-color: var(--primary);
+}
+
+.badge-success {
+  background-color: var(--success);
+}
+
+.badge-warning {
+  background-color: var(--warning);
+}
+
+.badge-danger {
+  background-color: var(--danger);
+}
+
+.badge-info {
+  background-color: var(--info);
+}
+
+.badge-secondary {
+  background-color: var(--secondary);
+}
+
+/* Update pagination */
+.pagination > .active > a,
+.pagination > .active > span,
+.pagination > .active > a:hover,
+.pagination > .active > span:hover,
+.pagination > .active > a:focus,
+.pagination > .active > span:focus {
+  background-color: var(--primary);
+  border-color: var(--primary);
+}
+
+.pagination > li > a:hover,
+.pagination > li > span:hover,
+.pagination > li > a:focus,
+.pagination > li > span:focus {
+  color: var(--primary);
+}
+
+/* Update checkboxes and radios */
+.ckbox-primary input[type="checkbox"]:checked + label:before {
+  border-color: var(--primary);
+  background-color: var(--primary);
+}
+
+.rdio-primary input[type="radio"]:checked + label:before {
+  border-color: var(--primary);
+}
+
+.rdio-primary input[type="radio"]:checked + label::after {
+  background-color: var(--primary);
+}
+
+/* Update dropdowns */
+.dropdown-menu > li > a:hover {
+  background-color: var(--primary);
+  color: #fff;
+}
+
+/* Update nav tabs */
+.nav-tabs > li.active > a,
+.nav-tabs > li.active > a:hover,
+.nav-tabs > li.active > a:focus {
+  color: var(--primary);
+  border-bottom-color: var(--primary);
+}
+
+.nav-tabs > li > a:hover {
+  color: var(--primary);
+}
+
+/* Update list groups */
+.list-group-item.active {
+  background-color: var(--primary);
+  border-color: var(--primary);
+}
+
+/* Update progress bars */
+.progress-bar {
+  background-color: var(--primary);
+}
+
+.progress-bar-success {
+  background-color: var(--success);
+}
+
+.progress-bar-warning {
+  background-color: var(--warning);
+}
+
+.progress-bar-danger {
+  background-color: var(--danger);
+}
+
+.progress-bar-info {
+  background-color: var(--info);
+}
+
+/* Update wells */
+.well {
+  background-color: #fff;
+  border: 1px solid #e1e8ed;
+}
+
+/* Update modals */
+.modal-header {
+  background-color: var(--primary);
+  color: #fff;
+}
+
+/* Update tooltips */
+.tooltip-inner {
+  background-color: var(--primary);
+}
+
+.tooltip.top .tooltip-arrow,
+.tooltip.top-left .tooltip-arrow,
+.tooltip.top-right .tooltip-arrow {
+  border-top-color: var(--primary);
+}
+
+.tooltip.right .tooltip-arrow {
+  border-right-color: var(--primary);
+}
+
+.tooltip.left .tooltip-arrow {
+  border-left-color: var(--primary);
+}
+
+.tooltip.bottom .tooltip-arrow,
+.tooltip.bottom-left .tooltip-arrow,
+.tooltip.bottom-right .tooltip-arrow {
+  border-bottom-color: var(--primary);
+}
