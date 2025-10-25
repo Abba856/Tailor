@@ -123,7 +123,7 @@ h1 {
         
         <li><a href="customeradd.php"><i class="fa fa-user"></i><span>Add Customer</span></a></li>
         <li><a href="customerview.php"><i class="fa fa-user"></i><span>View/Edit Customer</span></a></li>
-        <li><a href="customer_collected.php"><i class="fa fa-user"></i><span>Customers with Collected Orders</span></a></li>
+        <li><a href="customer_collected.php"><i class="fa fa-user"></i><span>Collected Orders</span></a></li>
         <li><a href="smslist.php"><i class="fa fa-envelope-o"></i><span>SENT MESSAGES</span></a></li>
 		<li><a href="emaillist.php"><i class="fa fa-envelope"></i><span>SENT EMAILS</span></a></li>
         
